@@ -1,0 +1,238 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\juegoautoapren\\assets\\01_scripts\\fallingspike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\fallingspike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\juegoautoapren\\assets\\01_scripts\\playerinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\playerinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\assets\\01_scripts\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\assets\\01_scripts\\key.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\key.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\assets\\01_scripts\\c#\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\c#\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\juegoautoapren\\assets\\01_scripts\\camarescrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\camarescrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\juegoautoapren\\assets\\01_scripts\\inventoryui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\inventoryui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\juegoautoapren\\assets\\01_scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\juegoautoapren\\assets\\01_scripts\\spike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\spike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\juegoautoapren\\assets\\01_scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\assets\\01_scripts\\c#\\platformcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\c#\\platformcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\assets\\01_scripts\\c#\\raycastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\c#\\raycastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\assets\\01_scripts\\c#\\controller2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E231FBC-CBF7-B092-39EF-1DCC2E210CF6}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\c#\\controller2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FallingSpike.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\FallingSpike.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\FallingSpike.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\FallingSpike.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\FallingSpike.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:22:26.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CamareScrip.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\CamareScrip.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\CamareScrip.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\CamareScrip.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\CamareScrip.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:01:27.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InventoryUI.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\InventoryUI.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\InventoryUI.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\InventoryUI.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\InventoryUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:01:17.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerInventory.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\PlayerInventory.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\PlayerInventory.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\PlayerInventory.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\PlayerInventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:00:55.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\MainMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\MainMenu.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\MainMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:00:51.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Key.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\Key.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\Key.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\Key.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\Key.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:30:50.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Door.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\Door.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\Door.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\Door.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\Door.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:31:37.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Spike.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\Spike.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\Spike.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\Spike.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\Spike.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:27:57.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\Player.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\Player.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\Player.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAQwGYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:30:41.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "player.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\c#\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\c#\\Player.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\c#\\Player.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\c#\\Player.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAEwAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:10:33.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RaycastController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\c#\\RaycastController.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\c#\\RaycastController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\c#\\RaycastController.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\c#\\RaycastController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvzgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:03:36.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PlatformController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\c#\\PlatformController.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\c#\\PlatformController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\c#\\PlatformController.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\c#\\PlatformController.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAQwN8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:04:47.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Controller2D.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\c#\\Controller2D.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\c#\\Controller2D.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\JuegoAutoApren\\Assets\\01_Scripts\\c#\\Controller2D.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\c#\\Controller2D.cs",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAQwNsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:01:54.253Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
